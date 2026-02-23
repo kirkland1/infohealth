@@ -62,6 +62,19 @@ logs/
 .DS_Store
 Thumbs.db
 
+# Snapshots
+.snapshots/
+.ss/
+
+# Legacy folders
+src/features/
+src/models/
+src/__pycache__/
+src/utils/__pycache__/
+
+# Output folders (if regeneratable)
+chatgpt_output/
+
 # Large backup files
 *.backup
 *_backup.jsonl
