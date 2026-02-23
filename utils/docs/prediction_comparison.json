@@ -1,0 +1,21 @@
+{
+  "our_model": {
+    "total": 48531,
+    "positive": 464,
+    "negative": 48067,
+    "prevalence": 0.9560899219055862
+  },
+  "chatgpt": {
+    "total": 48531,
+    "positive": 3687,
+    "negative": 44844,
+    "prevalence": 7.6
+  },
+  "expected": {
+    "prevalence": 4.0
+  },
+  "discrepancy": {
+    "difference": 3223,
+    "ratio": 7.946120689655173
+  }
+}

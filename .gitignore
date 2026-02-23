@@ -1,0 +1,71 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment variables
+.env
+.env.local
+
+# Data files (large)
+# Uncomment if you don't want to commit data files
+# data/*.jsonl
+# *.jsonl
+
+# Model files (large)
+models/*.pkl
+models/*.joblib
+
+# Feature files (large)
+features/*.json
+features/*.pkl
+
+# Output files (can be regenerated)
+# Uncomment if you don't want to commit predictions
+# */output/*.jsonl
+# predictions.jsonl
+
+# Checkpoints
+*_checkpoint*.json
+*.checkpoint
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large backup files
+*.backup
+*_backup.jsonl
+
+# Cache
+.cache/
+.pytest_cache/

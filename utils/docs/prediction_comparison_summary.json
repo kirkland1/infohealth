@@ -1,0 +1,18 @@
+{
+  "our_model": {
+    "total": 48531,
+    "positive": 464,
+    "prevalence": 0.9560899219055862
+  },
+  "chatgpt": {
+    "total": 48531,
+    "positive": 3538,
+    "prevalence": 7.290185654530094
+  },
+  "agreement": {
+    "both_positive": 188,
+    "chatgpt_only": 3350,
+    "our_only": 276,
+    "agreement_rate": 92.91586820794956
+  }
+}
